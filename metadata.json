@@ -1,0 +1,5 @@
+{
+  "name": "Authentiq - Digital Asset Verification",
+  "description": "A cryptographic platform to verify file authenticity and integrity using SHA-256 hashing and immutable timestamps.",
+  "requestFramePermissions": []
+}

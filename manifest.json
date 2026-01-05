@@ -1,0 +1,19 @@
+
+{
+  "name": "Authentiq Digital Registry",
+  "short_name": "Authentiq",
+  "description": "Cryptographic digital asset verification and provenance platform.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#007AFF",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/9331/9331580.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
